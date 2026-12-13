@@ -1,0 +1,82 @@
+<!DOCTYPE html>  <!-- ovo uvek ide prvo, da browser zna da je html5 -->
+<html lang="sr">  <!-- pocetak cele stranice, lang sr jer je na srpskom -->
+
+	<head>  <!-- podesavanja, ovo se ne vidi na sajtu -->
+		<meta charset="utf-8">  <!-- da rade nasa slova (č, š, ć, ž) -->
+		<meta name="viewport" content="width=device-width, initial-scale=1">  <!-- zbog telefona, da ne umanji sajt -->
+		<title>Nađa Pilić – Priče u slikama</title>  <!-- ovo pise gore na kartici browsera -->
+
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">  <!-- font archivo sa google fonts, 3 debljine -->
+
+		<link rel="stylesheet" href="style.css">  <!-- ovde povezujem css, tu je ceo dizajn -->
+	</head>  <!-- kraj podesavanja -->
+
+	<body>  <!-- odavde krece sve sto se vidi -->
+
+		<!-- Zaglavlje: ime levo, meni desno -->
+		<header>  <!-- zaglavlje, u css je flexbox: ime levo meni desno -->
+			<a href="index.html" class="ime">
+			<svg class="oko" viewBox="0 0 120 70" aria-hidden="true">  <!-- SVG logo: oko, nacrtano kodom -->
+				<g class="oko-kapak">  <!-- grupa koja trepce -->
+					<path class="oko-belo" d="M6 35 C 30 4, 90 4, 114 35 C 90 66, 30 66, 6 35 Z"/>  <!-- obris oka -->
+					<circle class="oko-duzica" cx="60" cy="35" r="17"/>  <!-- duzica -->
+					<circle class="oko-zenica" cx="60" cy="35" r="7"/>  <!-- zenica -->
+					<path class="oko-trepavice" d="M24 20 L17 11 M41 14 L37 4 M60 12 L60 2 M79 14 L83 4 M96 20 L103 11"/>  <!-- trepavice, 5 crtica na gornjem kapku -->
+				</g>
+			</svg>
+			Nađa Pilić</a>  <!-- klik vraca na pocetnu -->
+			<nav>  <!-- meni -->
+				<a href="#projekti">Priče</a>  <!-- # znaci skoci na deo ove stranice sa id projekti (kartice) -->
+				<a href="o-meni.html">O meni</a>  <!-- vodi na posebnu stranicu o-meni.html -->
+			</nav>  <!-- kraj menija -->
+		</header>  <!-- kraj zaglavlja -->
+
+		<!-- UVOD -->
+		<section id="uvod">  <!-- uvod na pocetnoj -->
+			<svg class="oko oko-veliko" viewBox="0 0 120 70" aria-hidden="true">  <!-- isti logo, veliki na naslovnoj -->
+				<g class="oko-kapak">  <!-- grupa koja trepce -->
+					<path class="oko-belo" d="M6 35 C 30 4, 90 4, 114 35 C 90 66, 30 66, 6 35 Z"/>  <!-- obris oka -->
+					<circle class="oko-duzica" cx="60" cy="35" r="17"/>  <!-- duzica -->
+					<circle class="oko-zenica" cx="60" cy="35" r="7"/>  <!-- zenica -->
+					<path class="oko-trepavice" d="M24 20 L17 11 M41 14 L37 4 M60 12 L60 2 M79 14 L83 4 M96 20 L103 11"/>  <!-- trepavice, 5 crtica na gornjem kapku -->
+				</g>
+			</svg>
+			<h1>Priče u slikama</h1>  <!-- glavni naslov, prvo slovo crveno (to je u css) -->
+			<p>Linija, tuš i malo čudnog. Ovde svaki crtež ima svoju priču.</p>  <!-- obican tekst -->
+		</section>  <!-- kraj sekcije -->
+
+		<!-- GRID SA KARTICAMA -->
+		<main id="projekti">  <!-- kartice, css je pravi gridom, i meni skace ovde -->
+
+			<a href="alisa.html" class="projekat">  <!-- kartica je ceo link, vodi na alisa.html -->
+				<img src="images/alisa.jpg" alt="Beli zec sa satom, ilustracija iz serije Alisa u zemlji čuda">  <!-- slika kartice: src gde je, alt sta je na njoj -->
+				<h2>Sve čudnije i čudnije</h2>  <!-- naslov kartice -->
+				<p>Alisa u zemlji čuda · digitalna ilustracija</p>  <!-- mali opis ispod (u css sivo i sitnije) -->
+			</a>  <!-- kraj kartice -->
+
+			<a href="carpe-diem.html" class="projekat">  <!-- druga kartica, vodi na carpe-diem.html -->
+				<img src="images/knjiga.jpg" alt="Lik-oko na nogama iz ilustrovane knjige Carpe Diem">  <!-- slika kartice: src gde je, alt sta je na njoj -->
+				<h2>Carpe Diem</h2>  <!-- naslov kartice -->
+				<p>ilustrovana knjiga · tuš na papiru</p>  <!-- mali opis ispod (u css sivo i sitnije) -->
+			</a>  <!-- kraj kartice -->
+
+			<a href="crtezi.html" class="projekat">  <!-- treca kartica, vodi na crtezi.html -->
+				<img src="images/duks.jpg" alt="Crni duks ručno oslikan moljcem, pečurkama i mesecom">  <!-- slika kartice: src gde je, alt sta je na njoj -->
+				<h2>Linija koja luta</h2>  <!-- naslov kartice -->
+				<p>crteži i oslikani duksevi</p>  <!-- mali opis ispod (u css sivo i sitnije) -->
+			</a>  <!-- kraj kartice -->
+
+		</main>  <!-- kraj kartica -->
+
+		<footer>  <!-- podnozje skroz dole -->
+			<p>
+				<a href="mailto:piliccnadja@gmail.com">piliccnadja@gmail.com</a>  <!-- mailto otvara novi mejl -->
+				·
+				<a href="https://pinterest.com/npilicc" target="_blank">Pinterest</a>  <!-- target _blank = otvara u novoj kartici -->
+			</p>
+			<p>© 2026 Nađa Pilić</p>  <!-- autorska prava -->
+		</footer>  <!-- kraj podnozja -->
+
+	</body>  <!-- kraj onoga sto se vidi -->
+
+</html>  <!-- kraj stranice -->

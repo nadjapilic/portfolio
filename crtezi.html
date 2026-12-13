@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+	<head>  <!-- isto kao na pocetnoj, samo drugi title -->
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Linija koja luta – Nađa Pilić</title>
+
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
+
+		<link rel="stylesheet" href="style.css">
+	</head>
+
+	<body>
+
+		<header>  <!-- isto zaglavlje kao na pocetnoj -->
+			<a href="index.html" class="ime">
+			<svg class="oko" viewBox="0 0 120 70" aria-hidden="true">  <!-- SVG logo: oko, nacrtano kodom -->
+				<g class="oko-kapak">  <!-- grupa koja trepce -->
+					<path class="oko-belo" d="M6 35 C 30 4, 90 4, 114 35 C 90 66, 30 66, 6 35 Z"/>  <!-- obris oka -->
+					<circle class="oko-duzica" cx="60" cy="35" r="17"/>  <!-- duzica -->
+					<circle class="oko-zenica" cx="60" cy="35" r="7"/>  <!-- zenica -->
+					<path class="oko-trepavice" d="M24 20 L17 11 M41 14 L37 4 M60 12 L60 2 M79 14 L83 4 M96 20 L103 11"/>  <!-- trepavice, 5 crtica na gornjem kapku -->
+				</g>
+			</svg>
+			Nađa Pilić</a>
+			<nav>
+				<a href="index.html#projekti">Priče</a>  <!-- ovde mora index.html ispred, jer kartice su na pocetnoj -->
+				<a href="o-meni.html">O meni</a>
+			</nav>
+		</header>
+
+		<a href="index.html" class="nazad">← nazad na priče</a>  <!-- link nazad na pocetnu, skroz levo ispod imena -->
+
+		<article id="detalj">  <!-- ceo projekat, kao kod urosa -->
+
+			<section class="story-intro">  <!-- uvod projekta: naslov, podaci, opis -->
+				<h1>Linija koja luta</h1>
+				<p>Isti rukopis na dve podloge: prvo na papiru, a onda i na tkanini.</p>  <!-- obican tekst -->
+			</section>  <!-- kraj sekcije -->
+
+			<!-- PRVI DEO: crtezi -->
+			<section class="deo">  <!-- podnaslov dela, css crta crvenu liniju iznad -->
+				<h2>Na papiru</h2>  <!-- podnaslov -->
+				<p>Izbor iz moje lične kolekcije crteža, u kojima se najjasnije vidi moj stil:<br>detaljna linija, tačkice i tuš.</p>  <!-- br = novi red -->
+			</section>
+
+			<section class="scatter">  <!-- razbacane slike: grid + nakrivljene u css -->
+
+				<img src="images/crtez-1.jpg" alt="Crtež tušem – grozd od očiju">  <!-- slika u razbacanom gridu -->
+				<img src="images/crtez-2.jpg" alt="Crtež tušem – cvet od šaka sa pčelom">
+				<img src="images/crtez-3.jpg" alt="Crtež tušem – anatomsko srce">
+			</section>
+
+			<!-- DRUGI DEO: duksevi -->
+			<section class="deo">  <!-- podnaslov dela, css crta crvenu liniju iznad -->
+				<h2>Na tkanini</h2>  <!-- podnaslov -->
+				<p>Želela sam da izađem iz zone komfora i dokažem sebi da crtež i ručni rad mogu da odu mnogo dalje od papira. Tako su nastali ručno oslikani duksevi, svaki od njih unikat.</p>
+			</section>
+
+			<section class="scatter">  <!-- razbacane slike: grid + nakrivljene u css -->
+
+				<img src="images/duks-1.jpg" alt="Duks sa velikim moljcem, mesecom, pečurkama i moljcima na rukavima" class="istaknut">  <!-- istaknut = najveci i u sredini (css) -->
+				<img src="images/duks-2.jpg" alt="Duks sa moljcem i pečurkama među zvezdama">  <!-- jos jedan duks -->
+				<img src="images/duks-3.jpg" alt="Duks sa meduzom i pečurkama">
+				<img src="images/duks-4.jpg" alt="Duks sa hobotnicom, pipcima i pečurkama">
+			</section>
+
+			<!-- STRELICE: prosla i sledeca prica -->
+			<nav class="dalje">  <!-- strelice za sledecu i proslu pricu (flexbox) -->
+				<a href="carpe-diem.html">← Carpe Diem</a>  <!-- strelica levo, prosla prica -->
+				<a href="alisa.html">Sve čudnije i čudnije →</a>  <!-- strelica desno, sledeca prica -->
+			</nav>
+		</article>
+
+		<footer>  <!-- isto podnozje kao na pocetnoj -->
+			<p>
+				<a href="mailto:piliccnadja@gmail.com">piliccnadja@gmail.com</a>
+				·
+				<a href="https://pinterest.com/npilicc" target="_blank">Pinterest</a>
+			</p>
+			<p>© 2026 Nađa Pilić</p>
+		</footer>
+
+	</body>
+
+</html>

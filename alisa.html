@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+	<head>  <!-- isto kao na pocetnoj, samo drugi title -->
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Alisa u zemlji čuda – Nađa Pilić</title>
+
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
+
+		<link rel="stylesheet" href="style.css">
+	</head>
+
+	<body>
+
+		<header>  <!-- isto zaglavlje kao na pocetnoj -->
+			<a href="index.html" class="ime">
+			<svg class="oko" viewBox="0 0 120 70" aria-hidden="true">  <!-- SVG logo: oko, nacrtano kodom -->
+				<g class="oko-kapak">  <!-- grupa koja trepce -->
+					<path class="oko-belo" d="M6 35 C 30 4, 90 4, 114 35 C 90 66, 30 66, 6 35 Z"/>  <!-- obris oka -->
+					<circle class="oko-duzica" cx="60" cy="35" r="17"/>  <!-- duzica -->
+					<circle class="oko-zenica" cx="60" cy="35" r="7"/>  <!-- zenica -->
+					<path class="oko-trepavice" d="M24 20 L17 11 M41 14 L37 4 M60 12 L60 2 M79 14 L83 4 M96 20 L103 11"/>  <!-- trepavice, 5 crtica na gornjem kapku -->
+				</g>
+			</svg>
+			Nađa Pilić</a>
+			<nav>
+				<a href="index.html#projekti">Priče</a>  <!-- ovde mora index.html ispred, jer kartice su na pocetnoj -->
+				<a href="o-meni.html">O meni</a>
+			</nav>
+		</header>
+
+		<a href="index.html" class="nazad">← nazad na priče</a>  <!-- link nazad na pocetnu, skroz levo ispod imena -->
+
+		<article id="detalj">  <!-- ceo projekat, kao kod urosa -->
+
+			<section class="story-intro">  <!-- uvod projekta: naslov, podaci, opis -->
+				<h1>Sve čudnije i čudnije</h1>
+				<p>Moj omiljeni crtani film iz detinjstva. Razvio je moju maštu i ljubav prema pomalo čudnim stilovima, koja se i danas vidi u svemu što crtam.</p>  <!-- obican tekst -->
+			</section>  <!-- kraj sekcije -->
+
+			<section class="story">  <!-- slike jedna ispod druge-->
+
+				<figure>  <!-- figure = slika + natpis zajedno -->
+					<img src="images/alisa-1.jpg" alt="Alisa stoji pored zečje rupe">  <!-- slika iz price, alt kaze sta je na njoj -->
+					<figcaption>Dosadno. Opasno dosadno.</figcaption>  <!-- natpis ispod slike -->
+				</figure>  <!-- kraj, ostali kadrovi su isto ovako -->
+
+				<figure>
+					<img src="images/alisa-2.jpg" alt="Alisa pada kroz spiralu">
+					<figcaption>Šta to pada?</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/alisa-3.jpg" alt="Bočica i kolač">
+					<figcaption>Popij. Pojedi. Ne pitaj.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/alisa-4.jpg" alt="Mala vrata ka vrtu">
+					<figcaption>Mala vrata, velika Alisa.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/alisa-5.jpg" alt="Beli zec sa satom">
+					<figcaption>Kasni. Uvek kasni.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/alisa-6.jpg" alt="Alisa pliva u moru suza">
+					<figcaption>Isplakala je more.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/alisa-7.jpg" alt="Ptica Dodo">
+					<figcaption>Trka bez kraja i bez smisla.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/alisa-8.jpg" alt="Kućica iz koje vire ruke">
+					<figcaption>Kuća je postala tesna.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/alisa-9.jpg" alt="Gusenica u dimu">
+					<figcaption>Sutra leptir. Danas filozof.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/alisa-10.jpg" alt="Osmeh Češirske mačke">
+					<figcaption>Mačka ode, osmeh ostade.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/alisa-11.jpg" alt="Šeširdžija i čajanka">
+					<figcaption>Šolja čaja, šešir pun ludila.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/alisa-12.jpg" alt="Kraljica srca">
+					<figcaption>Ruže su bele. Biće crvene.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/alisa-13.jpg" alt="Flamingo i jež">
+					<figcaption>Flamingo nije pristao na ovo.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/alisa-14.jpg" alt="Karte ispred dvorca">
+					<figcaption>Dvorac od karata, straža od špila.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/alisa-15.jpg" alt="Alisa leti među zvezdama">
+					<figcaption>Lebdi između zvezda i ludila.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/alisa-16.jpg" alt="Alisa spava pod drvetom">
+					<figcaption>San je bio stvaran. Ili obrnuto.</figcaption>
+				</figure>
+
+			</section>
+
+			<!-- STRELICE: prosla i sledeca prica -->
+			<nav class="dalje">  <!-- strelice za sledecu i proslu pricu (flexbox) -->
+				<a href="crtezi.html">← Linija koja luta</a>  <!-- strelica levo, prosla prica -->
+				<a href="carpe-diem.html">Carpe Diem →</a>  <!-- strelica desno, sledeca prica -->
+			</nav>
+		</article>
+
+		<footer>  <!-- isto podnozje kao na pocetnoj -->
+			<p>
+				<a href="mailto:piliccnadja@gmail.com">piliccnadja@gmail.com</a>
+				·
+				<a href="https://pinterest.com/npilicc" target="_blank">Pinterest</a>
+			</p>
+			<p>© 2026 Nađa Pilić</p>
+		</footer>
+
+	</body>
+
+</html>

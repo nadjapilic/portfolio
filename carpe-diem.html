@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+	<head>  <!-- isto kao na pocetnoj, samo drugi title -->
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Carpe Diem – Nađa Pilić</title>
+
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
+
+		<link rel="stylesheet" href="style.css">
+	</head>
+
+	<body>
+
+		<header>  <!-- isto zaglavlje kao na pocetnoj -->
+			<a href="index.html" class="ime">
+			<svg class="oko" viewBox="0 0 120 70" aria-hidden="true">  <!-- SVG logo: oko, nacrtano kodom -->
+				<g class="oko-kapak">  <!-- grupa koja trepce -->
+					<path class="oko-belo" d="M6 35 C 30 4, 90 4, 114 35 C 90 66, 30 66, 6 35 Z"/>  <!-- obris oka -->
+					<circle class="oko-duzica" cx="60" cy="35" r="17"/>  <!-- duzica -->
+					<circle class="oko-zenica" cx="60" cy="35" r="7"/>  <!-- zenica -->
+					<path class="oko-trepavice" d="M24 20 L17 11 M41 14 L37 4 M60 12 L60 2 M79 14 L83 4 M96 20 L103 11"/>  <!-- trepavice, 5 crtica na gornjem kapku -->
+				</g>
+			</svg>
+			Nađa Pilić</a>
+			<nav>
+				<a href="index.html#projekti">Priče</a>  <!-- ovde mora index.html ispred, jer kartice su na pocetnoj -->
+				<a href="o-meni.html">O meni</a>
+			</nav>
+		</header>
+
+		<a href="index.html" class="nazad">← nazad na priče</a>  <!-- link nazad na pocetnu, skroz levo ispod imena -->
+
+		<article id="detalj">  <!-- ceo projekat, kao kod urosa -->
+
+			<section class="story-intro">  <!-- uvod projekta: naslov, podaci, opis -->
+				<h1>Carpe Diem</h1>
+				<p>Carpe Diem je moja prva mala knjiga. Prati lik koji žrtvuje deo sebe kako bi postao najbolja verzija sebe, i koji na kraju, upornim radom i trudom, u tome i uspeva.</p>  <!-- obican tekst -->
+			</section>  <!-- kraj sekcije -->
+
+			<section class="story">  <!-- slike jedna ispod druge, kao kad listas knjigu -->
+
+				<figure>  <!-- figure = slika + natpis zajedno -->
+					<img src="images/knjiga-1.jpg" alt="Lik-oko među mnogo očiju, pa kreće ka lestvama">  <!-- slika iz price, alt kaze sta je na njoj -->
+					<figcaption>Među svojima, a ipak tuđ.</figcaption>  <!-- natpis ispod slike -->
+				</figure>  <!-- kraj, ostali kadrovi su isto ovako -->
+
+				<figure>
+					<img src="images/knjiga-2.jpg" alt="Kutija iz koje viri ruka i crtež kako se lik menja">
+					<figcaption>Plan: dati malo sebe, dobiti više.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/knjiga-3.jpg" alt="Police i prozori duž isprekidane staze">
+					<figcaption>Put je dug, a prozori gledaju.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/knjiga-4.jpg" alt="Lik-oko dobija noge">
+					<figcaption>Prvi put stoji na svojim nogama.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/knjiga-5.jpg" alt="Paukove mreže i ogroman pauk">
+					<figcaption>Neki strahovi imaju osam nogu.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/knjiga-6.jpg" alt="Kamenje sa cvetom i šakom, latinski tekst u stablu">
+					<figcaption>Svaki komad ima svoju cenu.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/knjiga-7.jpg" alt="Latinski tekst i lik koji leži na grani">
+					<figcaption>Umor. Pa opet ustajanje.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/knjiga-8.jpg" alt="Slagalica, rukovanje i ruka koja se predaje">
+					<figcaption>Dva nepotpuna. Sad malo potpunija.</figcaption>
+				</figure>
+
+				<figure>
+					<img src="images/knjiga-9.jpg" alt="Lik stoji ceo, sašiven, među cvećem">
+					<figcaption>Carpe diem.</figcaption>
+				</figure>
+
+			</section>
+
+			<!-- STRELICE: prosla i sledeca prica -->
+			<nav class="dalje">  <!-- strelice za sledecu i proslu pricu (flexbox) -->
+				<a href="alisa.html">← Sve čudnije i čudnije</a>  <!-- strelica levo, prosla prica -->
+				<a href="crtezi.html">Linija koja luta →</a>  <!-- strelica desno, sledeca prica -->
+			</nav>
+		</article>
+
+		<footer>  <!-- isto podnozje kao na pocetnoj -->
+			<p>
+				<a href="mailto:piliccnadja@gmail.com">piliccnadja@gmail.com</a>
+				·
+				<a href="https://pinterest.com/npilicc" target="_blank">Pinterest</a>
+			</p>
+			<p>© 2026 Nađa Pilić</p>
+		</footer>
+
+	</body>
+
+</html>

@@ -1,0 +1,443 @@
+/* =========================================
+	 OSNOVA - vazi za sve stranice
+	 ========================================= */
+
+/* reset: brisem razmake koje browser sam stavi */
+* {
+	margin: 0;  /* razmak spolja */
+	padding: 0;  /* razmak unutra */
+	box-sizing: border-box;  /* da padding i okvir ulaze u sirinu */
+}
+
+/* moje boje na jednom mestu (promenljive) */
+:root {
+	--papir: #f4f1ea;  /* boja papira */
+	--tus: #1a1a1a;  /* boja tusa, skoro crna */
+	--crvena: #c4122f;  /* crvena iz carpe diem */
+}
+
+body {
+	background-color: var(--papir);  /* boja pozadine */
+	color: var(--tus);  /* boja teksta */
+	font-family: "Archivo", Helvetica, Arial, sans-serif;  /* font, ako ne ucita archivo ide helvetica pa arial */
+	line-height: 1.6;  /* prored */
+}
+
+/* kartice (main) i projekat (#detalj) na sredini, max 1100px */
+main,
+#detalj {
+	max-width: 1100px;  /* ne siri se preko ovoga */
+	margin: 0 auto;  /* auto levo i desno = na sredini */
+	padding: 0 1.5rem;  /* razmak unutra */
+}
+
+/* naslovi debeli i malo zbijeni */
+h1, h2 {
+	font-weight: 800;  /* debljina slova */
+	letter-spacing: -0.02em;  /* razmak izmedju slova (minus = zbijeno) */
+	line-height: 1.1;  /* prored */
+}
+
+a {
+	color: var(--tus);  /* boja teksta */
+}
+
+
+/* =========================================
+	 ZAGLAVLJE (flexbox: ime levo, meni desno)
+	 ========================================= */
+
+header {
+	display: flex;  /* flexbox, sve u jedan red */
+	justify-content: space-between;  /* prvi skroz levo, zadnji skroz desno */
+	align-items: center;  /* poravnanje gore-dole */
+	padding: 1.5rem;  /* razmak unutra */
+	border-bottom: 1px solid var(--crvena);  /* linija ispod */
+}
+
+.ime {
+	font-weight: 800;  /* debljina slova */
+	font-size: 1.3rem;  /* velicina slova */
+	text-decoration: none;  /* none = link nije podvucen */
+}
+
+header nav a {
+	margin-left: 1.5rem;  /* razmak levo */
+	text-decoration: none;  /* none = link nije podvucen */
+}
+
+header nav a:hover {
+	color: var(--crvena);  /* boja teksta */
+}
+
+
+/* =========================================
+	 UVOD
+	 ========================================= */
+
+#uvod {
+	padding: 4rem 1.5rem 3rem;  /* razmak unutra (i sa strane, zbog telefona) */
+	text-align: center;  /* poravnanje teksta */
+}
+
+#uvod h1 {
+	font-size: 3rem;  /* velicina slova */
+	margin-bottom: 0.8rem;  /* razmak do teksta ispod */
+}
+
+
+
+/* =========================================
+	 GRID SA KARTICAMA (pocetna)
+	 ========================================= */
+
+#projekti {
+	max-width: 1300px;  /* sire od ostalog sadrzaja, da kartice budu vece */
+	display: grid;  /* grid, pravi mrezu */
+	grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));  /* koliko god kolona stane, svaka min 300px */
+	gap: 2.5rem;  /* razmak izmedju */
+	padding-bottom: 4rem;  /* razmak unutra dole */
+}
+
+.projekat {
+	display: block;  /* zauzme ceo red */
+	background-color: white;
+	border: 1px solid var(--tus);  /* okvir: debljina, vrsta, boja */
+	padding: 0.8rem;  /* razmak unutra */
+	text-decoration: none;  /* none = link nije podvucen */
+	transition: transform 0.2s, border-color 0.2s;  /* da promena bude glatka a ne nagla */
+}
+
+.projekat img {
+	width: 100%;  /* sirina */
+	aspect-ratio: 4 / 5;  /* sve slike isti oblik */
+	object-fit: cover;  /* sece umesto da razvlaci */
+	display: block;  /* zauzme ceo red */
+	filter: grayscale(100%);  /* crno-bela, kao skica */
+	transition: filter 0.3s;  /* da promena bude glatka a ne nagla */
+}
+
+.projekat h2 {
+	font-size: 1.3rem;
+	margin-top: 0.8rem;  /* razmak iznad */
+}
+
+.projekat p {
+	font-size: 0.85rem;  /* velicina slova */
+	color: #666;  /* boja teksta */
+}
+
+/* kad predjem misem preko kartice */
+.projekat:hover {
+	transform: translateY(-6px);  /* kartica se podigne 6px */
+	border-color: var(--crvena);
+}
+
+.projekat:hover img {
+	filter: grayscale(0%);  /* vrati boju */
+}
+
+.projekat:hover h2 {
+	color: var(--crvena);  /* boja teksta */
+}
+
+
+
+/* =========================================
+	 PODNOZJE
+	 ========================================= */
+
+footer {
+	text-align: center;  /* poravnanje teksta */
+	padding: 2rem;  /* razmak unutra */
+	font-size: 0.85rem;  /* velicina slova */
+	border-top: 1px solid var(--crvena);  /* linija iznad */
+}
+
+footer a {
+	text-decoration: none;  /* none = link nije podvucen */
+}
+
+footer a:hover {
+	color: var(--crvena);  /* boja teksta */
+}
+
+
+/* =========================================
+	 STRANICA PROJEKTA - prica (alisa, carpe diem)
+	 ========================================= */
+
+.nazad {
+	display: inline-block;  /* kao rec u redu ali moze razmak */
+	margin: 1.5rem 0 0 1.5rem;  /* isto odmaknuto od leve ivice kao ime u zaglavlju */
+	text-decoration: none;  /* none = link nije podvucen */
+}
+
+.nazad:hover {
+	color: var(--crvena);  /* boja teksta */
+}
+
+.story-intro {
+	max-width: 650px;  /* ne siri se preko ovoga */
+	margin: 0 auto;  /* auto levo i desno = na sredini */
+	padding: 3rem 0 1.5rem;  /* razmak unutra (gore vise, dole manje) */
+	text-align: center;  /* poravnanje teksta */
+}
+
+.story-intro h1 {
+	font-size: 2.6rem;  /* velicina slova */
+	margin-bottom: 1rem;  /* razmak do teksta ispod */
+}
+
+/* slike jedna ispod druge, kao listanje knjige */
+.story {
+	max-width: 800px;  /* ne siri se preko ovoga */
+	margin: 0 auto;  /* auto levo i desno = na sredini */
+	padding-top: 3rem;  /* razmak od opisa do prve slike, kao izmedju slika */
+	padding-bottom: 4rem;  /* razmak unutra dole */
+}
+
+.story img {
+	width: 100%;  /* sirina */
+	display: block;  /* zauzme ceo red */
+	margin-bottom: 2rem;  /* razmak ispod */
+	border: 1px solid var(--tus);  /* okvir: debljina, vrsta, boja */
+}
+
+/* slika sa natpisom: figure = slika + figcaption */
+.story figure {
+	margin-bottom: 4.5rem;  /* veliki razmak do sledece slike */
+}
+
+.story figure img {
+	margin-bottom: 0;  /* natpis se lepi za svoju sliku */
+}
+
+.story figcaption {
+	text-align: center;  /* poravnanje teksta */
+	font-style: italic;  /* italic = kurziv */
+	padding-top: 0.4rem;  /* razmak unutra gore */
+}
+
+/* manja slika (na stranici o meni), na sredini */
+.story img.manja {
+	max-width: 520px;  /* ne siri se preko ovoga (isto kao tekst iznad) */
+	margin: 0 auto;  /* na sredini */
+}
+
+/* tekst na stranici o meni iste sirine kao slika */
+.story-intro.uze {
+	max-width: 520px;
+}
+
+
+/* strelice dole: prosla levo, sledeca desno (flexbox) */
+.dalje {
+	display: flex;  /* flexbox, sve u jedan red */
+	justify-content: space-between;  /* prvi skroz levo, zadnji skroz desno */
+	padding: 2rem 0 3rem;  /* razmak unutra */
+	border-top: 1px solid var(--crvena);  /* linija iznad */
+	font-weight: 600;  /* debljina slova */
+}
+
+.dalje a {
+	text-decoration: none;  /* none = link nije podvucen */
+}
+
+.dalje a:hover {
+	color: var(--crvena);
+}
+
+
+/* =========================================
+	 LINIJA KOJA LUTA - crvena linija deli crteze od dukseva
+	 ========================================= */
+
+.deo {
+	max-width: 650px;  /* ne siri se preko ovoga */
+	margin: 1rem auto 0;  /* razmak spolja */
+	padding-top: 2.25rem;  /* razmak od linije do naslova */
+	text-align: center;  /* poravnanje teksta */
+	border-top: 1.5px solid var(--crvena);  /* linija iznad */
+}
+
+.deo h2 {
+	font-size: 1.8rem;  /* velicina slova */
+	margin-bottom: 0.9rem;  /* razmak do teksta */
+}
+
+
+/* =========================================
+	 RAZBACANE SLIKE - kao po stolu
+	 ========================================= */
+
+.scatter {
+	display: grid;  /* grid, pravi mrezu */
+	grid-template-columns: repeat(auto-fit, minmax(220px, 280px));  /* koliko stane, svaka 220-280px, prazne kolone nestanu */
+	justify-content: center;  /* slike na sredini */
+	gap: 2.5rem;  /* razmak izmedju */
+	padding: 3.5rem 0 5rem;  /* razmak unutra (gore veci, da slike ne budu prilepljene uz tekst) */
+}
+
+.scatter img {
+	width: 100%; 
+	display: block;  /* zauzme ceo red */
+	background: white;  /* pozadina */
+	padding: 0.6rem;  /* razmak unutra */
+	border: 1px solid var(--tus);  /* okvir: debljina, vrsta, boja */
+	box-shadow: 4px 4px 0 var(--tus);  /* senka: desno, dole, mutno, boja */
+	transition: transform 0.3s;  /* da promena bude glatka a ne nagla */
+}
+
+/* svaka slika malo nakrivljena */
+.scatter img:nth-child(odd)  { transform: rotate(-3deg); }
+.scatter img:nth-child(even) { transform: rotate(2deg); }
+.scatter img:nth-child(3n)   { transform: rotate(-1deg); }
+
+/* istaknut duks: ceo red, na sredini, najveci */
+.scatter img.istaknut {
+	grid-column: 1 / -1;  /* od prve do zadnje kolone, ceo red */
+	justify-self: center;  /* na sredini reda */
+	width: min(100%, 560px);  /* max 560px, na telefonu ceo red */
+	transform: rotate(-1deg);  /* pomeri okreni uvecaj */
+}
+
+/* kad predjem misem: ispravi se i malo uveca */
+.scatter img:hover {
+	transform: rotate(0deg) scale(1.05);  /* ispravi se i uveca 5% */
+}
+
+
+/* =========================================
+	 TELEFON (ekran uzi od 600px)
+	 ========================================= */
+
+@media (max-width: 600px) {  /* ovo vazi samo na telefonu (uze od 600px) */
+	#uvod h1 {
+		font-size: 2.2rem;
+	}
+
+	.story-intro h1 {
+		font-size: 2rem;
+	}
+
+	header nav a {
+		margin-left: 1rem;
+	}
+}
+
+
+/* =========================================
+	 LOGO - OKO (SVG ubacen direktno u HTML)
+	 ========================================= */
+
+/* malo oko u zaglavlju, pored imena */
+.ime {
+	display: flex;  /* oko i ime u jednom redu */
+	align-items: center;  /* poravnanje gore-dole */
+	gap: 0.6rem;  /* razmak izmedju oka i imena */
+}
+
+.oko {
+	width: 44px;  /* sirina malog oka */
+	height: auto;  /* visina ide sama, po viewBox-u */
+}
+
+/* veliko oko na naslovnoj, iznad naslova */
+.oko-veliko {
+	display: block;  /* svoj red */
+	width: 220px;  /* sirina velikog oka */
+	max-width: 60%;  /* da ne bude preveliko na telefonu */
+	margin: 0 auto 1.5rem;  /* na sredini, razmak ispod */
+}
+
+/* boje oka iz mojih promenljivih */
+.oko-belo {
+	fill: var(--papir);  /* belo oka = boja papira */
+	stroke: var(--tus);  /* obris tusem */
+	stroke-width: 4;  /* debljina linije */
+	stroke-linejoin: round;  /* zaobljeni uglovi */
+}
+
+.oko-duzica {
+	fill: var(--tus);  /* duzica crna */
+	transition: fill 0.3s;  /* boja se menja polako */
+}
+
+.oko-zenica {
+	fill: var(--papir);  /* zenica svetla, da se vidi na crnoj duzici */
+	transform-box: fill-box;  /* skalira se oko sebe */
+	transform-origin: center;  /* iz centra */
+	transition: transform 0.3s;  /* polako se siri */
+}
+
+.oko-trepavice {
+	fill: none;  /* linije, bez popune */
+	stroke: var(--tus);  /* crtane tusem */
+	stroke-width: 3.5;  /* debljina trepavica */
+	stroke-linecap: round;  /* zaobljeni krajevi */
+}
+
+/* ANIMACIJA (@keyframes): oko trepne na svake 4 sekunde */
+.oko-kapak {
+	transform-box: fill-box;  /* skalira se oko sebe */
+	transform-origin: center;  /* iz centra */
+	animation: trepni 4s infinite;  /* ime animacije, trajanje, ponavlja se zauvek */
+}
+
+@keyframes trepni {
+	0%, 92%, 100% { transform: scaleY(1); }  /* otvoreno */
+	95% { transform: scaleY(0.1); }  /* zatvoreno, spljosti se po visini */
+}
+
+/* INTERAKCIJA (:hover): kad predjem misem, duzica pocrveni i zenica se rasiri */
+.oko:hover .oko-duzica {
+	fill: var(--crvena);  /* crvena iz carpe diem */
+}
+
+.oko:hover .oko-zenica {
+	transform: scale(1.5);  /* zenica 1.5 puta veca */
+}
+
+
+/* =========================================
+	 ANIMIRANA TIPOGRAFIJA - stranica O meni
+	 ========================================= */
+
+/* naslov: slova izlaze jedno po jedno odozdo */
+.pokret span {
+	display: inline-block;  /* da span moze da se pomera (transform) */
+	opacity: 0;  /* na pocetku se ne vidi */
+	animation: izadji 0.6s ease-out forwards;  /* forwards = ostane na kraju animacije */
+	animation-delay: calc(var(--i) * 0.12s);  /* svako sledece slovo kasni 0.12s */
+}
+
+@keyframes izadji {
+	from { opacity: 0; transform: translateY(0.6em) rotate(-8deg); }  /* dole i nakrivljeno */
+	to   { opacity: 1; transform: translateY(0) rotate(0deg); }  /* na mestu */
+}
+
+/* hover: slovo na koje predjem misem poskoci i pocrveni */
+.pokret span:hover {
+	animation: none;  /* iskljuci ulaznu animaciju, da hover moze da pomeri slovo */
+	opacity: 1;  /* i da ostane vidljivo */
+	color: var(--crvena);  /* crvena */
+	transform: translateY(-0.15em) rotate(4deg);  /* malo gore i nakrivi se */
+	transition: transform 0.2s, color 0.2s;  /* glatko */
+}
+
+/* tekst ispod naslova se polako pojavi posle slova */
+.pojavi {
+	opacity: 0;  /* na pocetku se ne vidi */
+	animation: pojavi-se 1s ease-out 0.9s forwards;  /* krece posle 0.9s, kad slova izadju */
+}
+
+@keyframes pojavi-se {
+	from { opacity: 0; }
+	to   { opacity: 1; }
+}
+
+/* ko u podesavanjima iskljuci animacije, sve se odmah vidi */
+@media (prefers-reduced-motion: reduce) {
+	.pokret span, .pojavi { animation: none; opacity: 1; }
+}
